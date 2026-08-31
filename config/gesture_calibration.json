@@ -1,0 +1,18 @@
+{
+  "index_ext_thresh": 0.3634778397440543,
+  "index_ext_mean": 0.6755532841659299,
+  "index_curl_mean": -0.10463532688875904,
+  "middle_ext_thresh": 0.3760055798104137,
+  "middle_ext_mean": 0.7210981513939662,
+  "middle_curl_mean": -0.14163327756491484,
+  "ring_ext_thresh": 0.31761645885352424,
+  "ring_ext_mean": 0.638780071993852,
+  "ring_curl_mean": -0.16412896085696732,
+  "pinky_ext_thresh": 0.24815189503809504,
+  "pinky_ext_mean": 0.48719840980100326,
+  "pinky_curl_mean": -0.11041787710626727,
+  "thumb_dist_thresh": 0.5734203953429688,
+  "thumb_proj_thresh": 1.6713918290726928,
+  "gun_angle_thresh": 12.493963648435786,
+  "calibrated": true
+}

@@ -1,0 +1,100 @@
+{
+  "fire": {
+    "gesture": "CLOSED_FIST",
+    "cooldown_ms": 4000,
+    "activation_delay_ms": 400,
+    "color_primary": [1.0, 0.4, 0.05],
+    "color_secondary": [1.0, 0.8, 0.0],
+    "particle_count": 300,
+    "audio": {
+      "cast": "fire_cast.wav",
+      "loop": "fire_loop.wav",
+      "finish": "fire_explosion.wav"
+    },
+    "icon": "\ud83d\udd25"
+  },
+  "lightning": {
+    "gesture": "FINGER_POINT",
+    "cooldown_ms": 3500,
+    "activation_delay_ms": 300,
+    "color_primary": [0.6, 0.8, 1.0],
+    "color_secondary": [1.0, 1.0, 1.0],
+    "particle_count": 200,
+    "audio": {
+      "cast": "lightning_cast.wav",
+      "loop": "lightning_loop.wav",
+      "finish": "lightning_strike.wav"
+    },
+    "icon": "\u26a1"
+  },
+  "water": {
+    "gesture": "WAVE_MOTION",
+    "cooldown_ms": 4000,
+    "activation_delay_ms": 500,
+    "color_primary": [0.1, 0.5, 1.0],
+    "color_secondary": [0.5, 0.9, 1.0],
+    "particle_count": 250,
+    "audio": {
+      "cast": "water_cast.wav",
+      "loop": "water_loop.wav",
+      "finish": "water_wave.wav"
+    },
+    "icon": "\ud83d\udca7"
+  },
+  "flower": {
+    "gesture": "OPEN_PALM",
+    "cooldown_ms": 5000,
+    "activation_delay_ms": 800,
+    "color_primary": [1.0, 0.4, 0.7],
+    "color_secondary": [1.0, 0.9, 0.3],
+    "particle_count": 350,
+    "audio": {
+      "cast": "flower_cast.wav",
+      "loop": "flower_loop.wav",
+      "finish": "flower_bloom.wav"
+    },
+    "icon": "\ud83c\udf38"
+  },
+  "wind": {
+    "gesture": "CIRCLE_MOTION",
+    "cooldown_ms": 4500,
+    "activation_delay_ms": 600,
+    "color_primary": [0.8, 0.95, 0.8],
+    "color_secondary": [0.5, 0.8, 0.4],
+    "particle_count": 280,
+    "audio": {
+      "cast": "wind_cast.wav",
+      "loop": "wind_loop.wav",
+      "finish": "wind_burst.wav"
+    },
+    "icon": "\ud83c\udf00"
+  },
+  "shadow": {
+    "gesture": "HORNS",
+    "cooldown_ms": 5000,
+    "activation_delay_ms": 500,
+    "color_primary": [0.3, 0.0, 0.5],
+    "color_secondary": [0.6, 0.0, 0.9],
+    "particle_count": 320,
+    "audio": {
+      "cast": "shadow_cast.wav",
+      "loop": "shadow_loop.wav",
+      "finish": "shadow_burst.wav"
+    },
+    "icon": "\ud83c\udf11"
+  },
+  "ice": {
+    "gesture": "PEACE_SIGN",
+    "cooldown_ms": 4000,
+    "activation_delay_ms": 400,
+    "color_primary": [0.5, 0.85, 1.0],
+    "color_secondary": [0.9, 0.97, 1.0],
+    "particle_count": 250,
+    "audio": {
+      "cast": "ice_cast.wav",
+      "loop": "ice_loop.wav",
+      "finish": "ice_shatter.wav"
+    },
+    "icon": "\u2744\ufe0f"
+  }
+}

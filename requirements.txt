@@ -1,0 +1,8 @@
+opencv-python>=4.8
+mediapipe>=0.10,<1.0.0
+moderngl>=5.8
+pygame>=2.4
+numpy>=1.24
+protobuf==3.20.3
+Pillow>=10.0
+
