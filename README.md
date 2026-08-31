@@ -1,125 +1,134 @@
 # 🪄 Mythic Gesture Engine (MGE)
 
-A real-time **computer vision + GPU visual effects desktop engine** built in Python.
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![OpenGL 3.3](https://img.shields.io/badge/OpenGL-3.3%20Core-green.svg)](https://www.khronos.org/opengl/)
+[![MediaPipe](https://img.shields.io/badge/MediaPipe-Hands%200.10+-orange.svg)](https://developers.google.com/mediapipe)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Transform your webcam hand gestures into movie-quality cinematic magical abilities inspired by mythology and fantasy.
-
----
-
-## 🌟 Overview
-
-The **Mythic Gesture Engine** is not a basic hand-tracking demo. It is a full-fledged modular real-time graphics and computer vision system. It reads your webcam feed, runs geometric hand gesture recognition, and drives a GPU-accelerated particle engine, custom GLSL shaders, camera shake/glow effects, and audio synthesis in real time.
+> **Real-Time Computer Vision + GPU Visual Effects Engine** that transforms webcam hand gestures into cinematic, Doctor Strange / Elden Ring-style mythological magic spells with dynamic environment color grading and procedural elemental audio.
 
 ---
 
-## ⚡ Tech Stack
+## 🌟 Key Features
 
-* **Language**: Python 3.10+
-* **Computer Vision**: OpenCV + MediaPipe Hands (Legacy Solutions API)
-* **Graphics & Rendering**: ModernGL + Pygame (OpenGL 3.3 Core Profile)
-* **Vectorized Simulation**: NumPy (Struct-of-Arrays particle engine)
-* **Audio Engine**: Pygame Mixer + Procedural NumPy WAV Synthesizer
-* **Shaders**: GLSL (Point sprites, Gaussian Bloom, Heat Distortion, Lightning Arcs, Chromatic Aberration)
+* **🧠 Adaptive Self-Learning Calibration (`Press C`)**: 24-second calibration wizard that learns your specific hand dimensions, finger reach, and joint angles to eliminate false triggers and gesture overlap.
+* **🧭 Orientation-Independent Recognition**: Palm-relative vector math projects finger knuckles along your hand's personal up-axis ($\vec{V} = \text{WRIST} \to \text{MIDDLE\_MCP}$), allowing accurate casting whether your hand is upright, tilted, or angled.
+* **🌍 Real-Time Cinematic Environment Color Grading**: The physical camera background dynamically transforms into distinct mythological realms (Solar Ember for Fire, Glacial Arctic for Ice, Void Purple for Shadow, Emerald Forest for Nature).
+* **⚡ Vectorized GPU Particle Simulation**: Simulates over 20,000+ particles at 60 FPS using NumPy Struct-of-Arrays (SoA) and ModernGL OpenGL 3.3 compute passes.
+* **🎵 Procedural Elemental Audio Synthesis**: Cinema-grade procedural DSP audio generation (Tesla coil arcs, 42Hz supernova sub-bass, harmonic crystal chimes, pentatonic harp sweeps).
+* **🙌 True Multi-Hand & Dual-Wield Combo Casting**: Cast independent spells simultaneously with both hands, or combine hands for ultimate dual-hand mythical arts (e.g. *Twin Lightning Arc*, *Solar Lotus Nova*, *Meteor Cataclysm*).
+* **🔍 Live Diagnostic HUD**: Real-time per-finger tracking badges (**T**, **I**, **M**, **R**, **P**) with color-coded skeleton feedback.
 
 ---
 
-## 📜 Magical Spells & Gestures
+## 📜 Elemental Spell Compendium
 
-| Spell | Gesture Required | Visual Effects |
+### Single-Hand Spells
+| Gesture | Element & School | Environment Atmosphere | Sound Signature |
+| :--- | :--- | :--- | :--- |
+| 🖐️ **Open Palm** | 🌸 **Nature Bloom (Yggdrasil)** | Emerald Forest & Golden Rays | Pentatonic Harp Arpeggio & Gaia Bloom Chord |
+| ✊ **Closed Fist** | 🔥 **Inferno Phoenix (Solar)** | Solar Amber & Deep Crimson | Flame Roar & 42Hz Supernova Sub-Bass Punch |
+| 👆 **Index Point**| ⚡ **Thunder Tempest (Raiden)** | Electric Cyan & Teal Pop | Tesla Ionization Buzz & Supersonic Thunderclap |
+| ✌️ **Peace Sign** | ❄️ **Glacial Blizzard (Arctic)** | Cold Ice-Cyan & Frost Exposure | Harmonic Crystal Bells & Glacier Shatter |
+| 🤙 **Shaka / Thumb**| 🌑 **Eclipse Void (Dark Matter)**| Cosmic Void Purple & Shadow Crush| 24Hz Singularity Drone & Vacuum Implosion |
+| 🔫 **Gun Sign**   | 💧 **Water Torrent (Leviathan)**| Deep Oceanic Azure & Teal Glow | Rushing Hydrodynamic Vortex & Tidal Wave |
+| 3️⃣ **Three Fingers**| 🌀 **Cyclone Tempest (Anemoi)**| Ethereal Silver Gale & Aero Cyan | Swirling Cyclone Whoosh & Hurricane Gust |
+
+### Dual-Hand Ultimate Combos
+| Dual Gesture | Ultimate Spell | Visual Effect |
 | :--- | :--- | :--- |
-| **🔥 Fire Magic** | `CLOSED_FIST` | Flame circle, ember burst, heat shimmer distortion, phoenix wing flash, explosion |
-| **⚡ Lightning Strike** | `FINGER_POINT` | Electric charge, blue orb, procedural lightning arc shader, chromatic aberration, storm flash |
-| **💧 Water Torrent** | `WAVE_MOTION` | Water droplets, ribbon stream trailing hand movement, ocean wave splash |
-| **🌸 Nature Bloom** | `OPEN_PALM` / `LOTUS` | Petal sprinkle, blooming flowers, vine spiral, light shafts, golden lotus |
-| **🌀 Wind Vortex** | `CIRCLE_MOTION` | Swirling leaves, expanding wind rings, tornado vortex, wind blades |
-| **🌑 Shadow Realm** | `HORNS` | Dark smoke, purple energy aura, shadow tendrils, vignette, dark explosion |
-| **❄️ Frost Shatter** | `PEACE_SIGN` | Snow flurry, ice crystal spikes, frost edge vignette, shatter burst |
+| 👐 **Dual Open Palms (Close)** | 🌸 **Solar Lotus Nova** | 3-Tier Multi-Layer Blooming Lotus Mandala with Living Vines |
+| 👆👆 **Dual Index Points** | ⚡ **Twin Arc Lightning** | High-Voltage Connecting Electric Arc between Hands |
+| ✊✊ **Dual Closed Fists** | 🔥 **Meteor Cataclysm** | Dual-Core Gravitational Fireball Convergence with Screen Shake |
+| ✌️✌️ **Dual Peace Signs** | ❄️ **Absolute Zero Blizzard** | Dual-Vortex Cryo Shockwave & Frost Shatter Ring |
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture Pipeline
 
 ```
-Webcam (Threaded OpenCV)
+Webcam Feed (Threaded OpenCV / DirectShow)
         ↓ BGR Frame
-MediaPipe Hands (RGB Landmarks)
-        ↓ 21 Hand Landmarks
-Gesture Recognizer (Geometry + Debouncing)
-        ↓ Trigger Event
-Spell Manager (Phase Timeline Animator)
+Real-Time Cinematic Color Grader (Dynamic LUT / CLAHE in LAB space)
         ↓
-Particle System (NumPy SoA)  +  Screen Effects Manager
-        ↓                               ↓
-ModernGL Renderer (Offscreen FBO + Shader Pass)
-        ├─ Camera Background Texture
-        ├─ Point Sprite Particles (Bloom Pass)
-        ├─ Procedural Lightning Pass
-        └─ Fantasy HUD Overlay
+MediaPipe Hand Landmarker (3D Landmarks, Max 2 Hands)
         ↓
-Pygame OpenGL Display Window (60 FPS)
+Spatial Slot Tracker & Palm-Relative Vector Classifier
+        ↓
+Adaptive Gesture Engine (Personalized Calibration Thresholds)
+        ↓
+Spell Lifecycle Manager (Phase Timelines & Dual-Combo Resolver)
+        ├─ Vectorized NumPy Particle Engine (20k+ particles)
+        ├─ Procedural Audio Engine (Pygame Mixer + Multi-Channel DSP)
+        └─ Offscreen ModernGL Framebuffer (Bloom, Lightning, Shaders)
+        ↓
+Alpha-Composited RGBA Buffer + Dynamic Sacred Geometry HUD
+        ↓
+OpenCV Display Window (60 FPS V-Sync)
 ```
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Quick Start
 
 ### Prerequisites
-
-* Python 3.10 or higher
-* Webcam connected to system
+* **Python 3.10+**
+* Webcam connected to your computer
 
 ### Installation
 
 ```bash
-cd d:/projects/MGE
+# Clone the repository
+git clone https://github.com/<your-username>/mythic-gesture-engine.git
+cd mythic-gesture-engine
+
+# Install dependencies
 pip install -r requirements.txt
 ```
 
-### Running the Application
+### Running the Engine
 
 ```bash
 python main.py
 ```
 
-### Controls
-
-* **Q / ESC**: Exit application
-* **Webcam Gestures**: Perform any of the 7 gestures in front of your camera to cast spells!
-
----
-
-## 🛠️ Verification & Test Modes
-
-Run self-testing modes without needing a webcam:
-
-```bash
-# Test particle engine rendering
-python main.py --test-particles
-
-# Test audio synthesis engine
-python main.py --test-audio
-```
+### Keyboard Shortcuts
+* **`C`** — Start the **Interactive Calibration Wizard** (~24 seconds).
+* **`ESC` / `Q`** — Quit the application.
 
 ---
 
-## 📁 Directory Structure
+## 📁 Repository Structure
 
 ```
 MGE/
-├── main.py                # Main application entry point & loop
-├── requirements.txt       # Dependencies
-├── README.md              # Project documentation
-├── config/                # JSON settings & spell definitions
-├── camera/                # Threaded low-latency webcam capture
-├── gesture/               # MediaPipe hand tracker & geometric recognizer
-├── spells/                # Modular spell implementations (Fire, Lightning, etc.)
-├── particles/             # Vectorized NumPy particle engine & configs
-├── effects/               # Screen shake, flash, chromatic aberration, heat shimmer
-├── animations/            # Timeline keyframe animator
-├── renderer/              # ModernGL renderer & shader manager
-├── audio/                 # Pygame Mixer engine & procedural sound generator
-├── ui/                    # Fantasy HUD & magic rune circle generator
-├── utils/                 # Math utilities, logger, FPS counter
-└── assets/
-    └── shaders/           # GLSL shaders (particle, bloom, lightning, screen_fx, bg)
+├── main.py                     # Main engine loop & orchestrator
+├── requirements.txt            # Python dependencies
+├── README.md                   # Documentation
+├── config/
+│   ├── settings.json           # Display, particle, and camera config
+│   ├── spells.json             # Spell timing and visual parameters
+│   └── gesture_calibration.json# Saved personalized hand calibration data
+├── camera/
+│   └── capture.py              # Low-latency threaded webcam capture
+├── gesture/
+│   ├── hand_tracker.py         # MediaPipe wrapper with EMA smoothing
+│   ├── recognizer.py           # Palm-relative vector classifier
+│   ├── calibrator.py           # Interactive personalized calibration wizard
+│   └── gestures.py             # Gesture definitions & cooldown configurations
+├── spells/                     # Modular spell classes (Fire, Lightning, Ice, etc.)
+├── particles/                  # Vectorized NumPy particle simulation
+├── effects/
+│   ├── color_grader.py         # Real-time environment color grading
+│   └── screen_effects.py       # Camera shake, chromatic aberration, flashes
+├── renderer/                   # ModernGL offscreen OpenGL 3.3 renderer & shaders
+├── audio/                      # Procedural DSP audio synthesizer & sound engine
+├── ui/                         # Doctor Strange-style sacred geometry HUD & mandalas
+└── utils/                      # Vector math, logging, and FPS utilities
 ```
+
+---
+
+## 📄 License
+
+Distributed under the **MIT License**. See `LICENSE` for more information.
